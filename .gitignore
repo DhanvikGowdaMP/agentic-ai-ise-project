@@ -1,8 +1,35 @@
-.env
-.venv/
-venv/
+# Python
 __pycache__/
 *.py[cod]
+*.pyo
+*.egg-info/
 .pytest_cache/
-.coverage
+.mypy_cache/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Flask
+instance/
+
+# IDE
+.vscode/
+.idea/
+
+# OS files
 .DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Build files
+build/
+dist/

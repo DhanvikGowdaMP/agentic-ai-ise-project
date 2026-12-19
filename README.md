@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # StudyBuddy AI
 
 A clean, responsive AI-powered learning companion built with Flask, Google Gemini,
@@ -80,3 +81,7 @@ For a production deployment, use HTTPS, a production WSGI server (such as Gunico
 a managed secret store, request rate limiting, and monitoring. Do not enable Flask
 debug mode in production. AI-generated content should be checked against trusted
 course material.
+=======
+# agentic-ai-ise-project
+Agentic AI-based project developed by Information Science and Engineering (ISE) students as part of a college academic project.
+>>>>>>> 6675bc32ef341883a76e696d8fd983fc6bf9ce62
