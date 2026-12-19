@@ -1,87 +1,61 @@
-<<<<<<< HEAD
-# StudyBuddy AI
+# Agentic AI Projects
 
-A clean, responsive AI-powered learning companion built with Flask, Google Gemini,
-HTML, CSS, and vanilla JavaScript.
+A collection of AI-powered applications and intelligent software projects developed using modern technologies, programming frameworks, and AI integrations.
 
-## Features
-- **AI Study Assistant** — clear explanations and examples for academic questions.
-- **Notes Summarizer** — structured revision notes while retaining key information.
-- **Quiz Generator** — five multiple-choice questions with answers and explanations.
-- **Study Planner** — distributes available study time across unique subjects.
-- **Doubt Solver** — step-by-step concept explanations.
-- **Health endpoint** — `GET /api/health` for basic deployment checks.
+## Projects
 
-## Project structure
+### 1. SmartLib AI
+An AI-powered library assistant designed to simplify book discovery and library operations through conversational interaction and intelligent search.
+
+**Technologies:** Python, Flask, SQLite, Groq API, HTML, CSS, JavaScript.
+
+### 2. Travel Guide AI Chatbot
+An AI-powered travel assistant that helps users explore destinations, discover attractions, and generate personalized travel itineraries.
+
+**Technologies:** Python, Flask, Groq API, HTML, CSS, JavaScript.
+
+### 3. Study Buddy AI
+An AI-powered learning companion that supports students with academic explanations, note summarization, quiz generation, doubt solving, and study planning.
+
+**Technologies:** Python, Flask, Google Gemini API, HTML, CSS, JavaScript.
+
+## Objectives
+
+- Develop practical applications using Artificial Intelligence.
+- Explore AI API integration and backend development.
+- Build responsive and user-friendly web applications.
+- Apply software engineering principles through real-world projects.
+- Continuously improve projects with new features and enhancements.
+
+## Repository Structure
+
 ```text
-study-buddy-ai/
-├── ai_logic/
-│   ├── __init__.py
-│   └── assistant.py
-├── routes/
-│   ├── __init__.py
-│   └── api.py
-├── services/
-│   ├── __init__.py
-│   └── study_service.py
-├── static/
-│   ├── css/style.css
-│   └── js/app.js
-├── templates/index.html
-├── .env.example
+agentic-ai-ise-project/
+│
+├── smartlib-ai/
+├── travel-guide-ai-chatbot/
+├── study-buddy-ai/
+│
 ├── .gitignore
-├── app.py
-└── requirements.txt
+└── README.md
 ```
 
-## Run locally (Windows)
-1. Install Python 3.10 or later.
-2. Open a terminal in this folder.
-3. Create and activate a virtual environment:
-   ```powershell
-   py -m venv .venv
-   .venv\Scripts\activate
+## Getting Started
+
+1. Clone the repository:
+
+   ```bash
+   git clone https://github.com/DhanvikGowdaMP/agentic-ai-ise-project.git
    ```
-4. Install packages:
-   ```powershell
-   python -m pip install -r requirements.txt
-   ```
-5. Copy `.env.example` to `.env` and add your Gemini API key:
-   ```powershell
-   Copy-Item .env.example .env
-   ```
-6. Start the app:
-   ```powershell
-   python app.py
-   ```
-7. Visit `http://127.0.0.1:5000`.
 
-## Configuration
-- `GEMINI_API_KEY` — required for AI-powered features.
-- `GEMINI_MODEL` — model identifier; defaults to `gemini-2.5-flash`.
-- `FLASK_DEBUG` — set to `1` only for local development.
-- `PORT` — server port (default `5000`).
+2. Navigate to the required project directory.
 
-Never commit `.env` or expose your API key in frontend JavaScript.
+3. Follow the individual project's README for installation, configuration, and execution instructions.
 
-## API
-All endpoints accept JSON and return JSON.
+## Contributions
 
-| Method | Endpoint | Request body |
-|---|---|---|
-| POST | `/api/ask` | `{"question":"Explain photosynthesis"}` |
-| POST | `/api/summarize` | `{"notes":"Paste notes..."}` |
-| POST | `/api/quiz` | `{"topic":"Operating systems"}` |
-| POST | `/api/solve` | `{"question":"What is deadlock?"}` |
-| POST | `/api/plan` | `{"subjects":["DBMS","Python"],"hours":2}` |
-| GET | `/api/health` | — |
+Contributions, suggestions, and improvements are welcome. Feel free to explore the projects and suggest enhancements.
 
-## Production notes
-For a production deployment, use HTTPS, a production WSGI server (such as Gunicorn),
-a managed secret store, request rate limiting, and monitoring. Do not enable Flask
-debug mode in production. AI-generated content should be checked against trusted
-course material.
-=======
-# agentic-ai-ise-project
-Agentic AI-based project developed by Information Science and Engineering (ISE) students as part of a college academic project.
->>>>>>> 6675bc32ef341883a76e696d8fd983fc6bf9ce62
+## License
+
+This repository is intended for educational and development purposes.
